@@ -126,6 +126,12 @@ cv:
         start_date: 2018
         end_date: 
         summary: "Check out all of my projects on my [GitHub Profile](https://github.com/nureddinfarzaliyev) or on my [Portfolio](https://farzaliyev.netlify.app)" 
+    social_activities:
+      - name: "15th World Forum on Intercultural Dialogue"
+        date: 2026-10
+        highlights: 
+          - "Volunteered on the opening ceremony."
+          - "Helped organizing transport."
 design:
   theme: engineeringresumes
   # page:
@@ -292,7 +298,7 @@ locale:
   #   - November
   #   - December
 settings:
-  current_date: '2026-08-07'
+  current_date: '2026-12-08'
   render_command:
     design:
     locale:
