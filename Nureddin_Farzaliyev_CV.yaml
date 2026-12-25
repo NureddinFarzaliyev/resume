@@ -127,11 +127,15 @@ cv:
         end_date: 
         summary: "Check out all of my projects on my [GitHub Profile](https://github.com/nureddinfarzaliyev) or on my [Portfolio](https://farzaliyev.netlify.app)" 
     social_activities:
-      - name: "15th World Forum on Intercultural Dialogue"
+      - name: "[15th World Forum on Intercultural Dialogue](https://raw.githubusercontent.com/NureddinFarzaliyev/resume/master/certificates/wfid.jpg)"
         date: 2026-10
         highlights: 
           - "Volunteered on the opening ceremony."
           - "Helped organizing transport."
+      - name: "XII Baku International Book Fair"
+        date: 2026-10
+        highlights:
+          - "Helped guiding guests in the venue."
 design:
   theme: engineeringresumes
   # page:
